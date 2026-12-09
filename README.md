@@ -1,2 +1,2 @@
 # projeto
-biblioteca
+biblioteca de projetos
