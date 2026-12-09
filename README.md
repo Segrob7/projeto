@@ -1,2 +1,2 @@
 # projeto
-biblioteca de projetos
+rotating cube using SDL2
